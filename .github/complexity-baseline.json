@@ -1,0 +1,20 @@
+{
+ "ruff C901 | fsd50k_calibrate.py | cmd_calibrate": [
+  30
+ ],
+ "ruff C901 | fsd50k_calibrate.py | cmd_evaluate": [
+  14
+ ],
+ "ruff C901 | fsd50k_calibrate.py | cmd_separability": [
+  11
+ ],
+ "ruff C901 | fsd50k_calibrate.py | score": [
+  11
+ ],
+ "ruff C901 | music_calibrate.py | run": [
+  14
+ ],
+ "ruff C901 | validate_signatures.py | check": [
+  22
+ ]
+}
